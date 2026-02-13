@@ -1,0 +1,496 @@
+!DOCTYPE html>
+
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>I LOVE YOU</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+
+    body {
+        font-family: 'Georgia', serif;
+        background: linear-gradient(135deg, #8B0000 0%, #DC143C 50%, #C71585 100%);
+        color: #2c1810;
+        line-height: 1.8;
+        overflow-x: hidden;
+    }
+
+    .rose-border {
+        position: absolute;
+        pointer-events: none;
+        z-index: 1000;
+    }
+
+    .rose-border.top-left {
+        top: 0;
+        left: 0;
+        width: 200px;
+        height: 200px;
+        background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200"><defs><radialGradient id="rose1" cx="50%25" cy="50%25"><stop offset="0%25" style="stop-color:%23FF69B4"/><stop offset="50%25" style="stop-color:%23DC143C"/><stop offset="100%25" style="stop-color:%238B0000"/></radialGradient></defs><g transform="translate(30,30)"><circle cx="40" cy="40" r="15" fill="url(%23rose1)" opacity="0.9"/><circle cx="38" cy="38" r="10" fill="%23FF1493" opacity="0.8"/><circle cx="42" cy="42" r="8" fill="%23C71585" opacity="0.7"/><path d="M40,25 Q35,30 40,40 Q45,30 40,25" fill="%2334A853" opacity="0.8"/><ellipse cx="40" cy="50" rx="3" ry="8" fill="%2334A853" opacity="0.8"/></g><g transform="translate(80,60) scale(0.8)"><circle cx="40" cy="40" r="15" fill="url(%23rose1)" opacity="0.9"/><circle cx="38" cy="38" r="10" fill="%23FF1493" opacity="0.8"/><circle cx="42" cy="42" r="8" fill="%23C71585" opacity="0.7"/><path d="M40,25 Q35,30 40,40 Q45,30 40,25" fill="%2334A853" opacity="0.8"/><ellipse cx="40" cy="50" rx="3" ry="8" fill="%2334A853" opacity="0.8"/></g><g transform="translate(130,20) scale(0.6)"><circle cx="40" cy="40" r="15" fill="url(%23rose1)" opacity="0.9"/><circle cx="38" cy="38" r="10" fill="%23FF1493" opacity="0.8"/><circle cx="42" cy="42" r="8" fill="%23C71585" opacity="0.7"/><path d="M40,25 Q35,30 40,40 Q45,30 40,25" fill="%2334A853" opacity="0.8"/><ellipse cx="40" cy="50" rx="3" ry="8" fill="%2334A853" opacity="0.8"/></g></svg>') no-repeat;
+    }
+
+    .rose-border.top-right {
+        top: 0;
+        right: 0;
+        width: 200px;
+        height: 200px;
+        background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200"><defs><radialGradient id="rose2" cx="50%25" cy="50%25"><stop offset="0%25" style="stop-color:%23FF69B4"/><stop offset="50%25" style="stop-color:%23DC143C"/><stop offset="100%25" style="stop-color:%238B0000"/></radialGradient></defs><g transform="translate(130,30) scale(-1,1)"><circle cx="40" cy="40" r="15" fill="url(%23rose2)" opacity="0.9"/><circle cx="38" cy="38" r="10" fill="%23FF1493" opacity="0.8"/><circle cx="42" cy="42" r="8" fill="%23C71585" opacity="0.7"/><path d="M40,25 Q35,30 40,40 Q45,30 40,25" fill="%2334A853" opacity="0.8"/><ellipse cx="40" cy="50" rx="3" ry="8" fill="%2334A853" opacity="0.8"/></g><g transform="translate(80,60) scale(-0.8,0.8)"><circle cx="40" cy="40" r="15" fill="url(%23rose2)" opacity="0.9"/><circle cx="38" cy="38" r="10" fill="%23FF1493" opacity="0.8"/><circle cx="42" cy="42" r="8" fill="%23C71585" opacity="0.7"/><path d="M40,25 Q35,30 40,40 Q45,30 40,25" fill="%2334A853" opacity="0.8"/><ellipse cx="40" cy="50" rx="3" ry="8" fill="%2334A853" opacity="0.8"/></g><g transform="translate(30,20) scale(-0.6,0.6)"><circle cx="40" cy="40" r="15" fill="url(%23rose2)" opacity="0.9"/><circle cx="38" cy="38" r="10" fill="%23FF1493" opacity="0.8"/><circle cx="42" cy="42" r="8" fill="%23C71585" opacity="0.7"/><path d="M40,25 Q35,30 40,40 Q45,30 40,25" fill="%2334A853" opacity="0.8"/><ellipse cx="40" cy="50" rx="3" ry="8" fill="%2334A853" opacity="0.8"/></g></svg>') no-repeat;
+    }
+
+    .rose-border.bottom-left {
+        bottom: 0;
+        left: 0;
+        width: 200px;
+        height: 200px;
+        background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200"><defs><radialGradient id="rose3" cx="50%25" cy="50%25"><stop offset="0%25" style="stop-color:%23FF69B4"/><stop offset="50%25" style="stop-color:%23DC143C"/><stop offset="100%25" style="stop-color:%238B0000"/></radialGradient></defs><g transform="translate(30,130) scale(1,-1)"><circle cx="40" cy="40" r="15" fill="url(%23rose3)" opacity="0.9"/><circle cx="38" cy="38" r="10" fill="%23FF1493" opacity="0.8"/><circle cx="42" cy="42" r="8" fill="%23C71585" opacity="0.7"/><path d="M40,25 Q35,30 40,40 Q45,30 40,25" fill="%2334A853" opacity="0.8"/><ellipse cx="40" cy="50" rx="3" ry="8" fill="%2334A853" opacity="0.8"/></g><g transform="translate(80,100) scale(0.8,-0.8)"><circle cx="40" cy="40" r="15" fill="url(%23rose3)" opacity="0.9"/><circle cx="38" cy="38" r="10" fill="%23FF1493" opacity="0.8"/><circle cx="42" cy="42" r="8" fill="%23C71585" opacity="0.7"/><path d="M40,25 Q35,30 40,40 Q45,30 40,25" fill="%2334A853" opacity="0.8"/><ellipse cx="40" cy="50" rx="3" ry="8" fill="%2334A853" opacity="0.8"/></g></svg>') no-repeat;
+    }
+
+    .rose-border.bottom-right {
+        bottom: 0;
+        right: 0;
+        width: 200px;
+        height: 200px;
+        background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200"><defs><radialGradient id="rose4" cx="50%25" cy="50%25"><stop offset="0%25" style="stop-color:%23FF69B4"/><stop offset="50%25" style="stop-color:%23DC143C"/><stop offset="100%25" style="stop-color:%238B0000"/></radialGradient></defs><g transform="translate(130,130) scale(-1,-1)"><circle cx="40" cy="40" r="15" fill="url(%23rose4)" opacity="0.9"/><circle cx="38" cy="38" r="10" fill="%23FF1493" opacity="0.8"/><circle cx="42" cy="42" r="8" fill="%23C71585" opacity="0.7"/><path d="M40,25 Q35,30 40,40 Q45,30 40,25" fill="%2334A853" opacity="0.8"/><ellipse cx="40" cy="50" rx="3" ry="8" fill="%2334A853" opacity="0.8"/></g><g transform="translate(80,100) scale(-0.8,-0.8)"><circle cx="40" cy="40" r="15" fill="url(%23rose4)" opacity="0.9"/><circle cx="38" cy="38" r="10" fill="%23FF1493" opacity="0.8"/><circle cx="42" cy="42" r="8" fill="%23C71585" opacity="0.7"/><path d="M40,25 Q35,30 40,40 Q45,30 40,25" fill="%2334A853" opacity="0.8"/><ellipse cx="40" cy="50" rx="3" ry="8" fill="%2334A853" opacity="0.8"/></g></svg>') no-repeat;
+    }
+
+    .container { you are my love
+        max-width: 900px;
+        margin: 0 auto;
+        padding: 60px 40px;
+        position: relative;
+        z-index: 1;
+    }
+
+    .header {
+        text-align: center;
+        padding: 80px 20px;
+        background: rgba(255, 255, 255, 0.95);
+        border-radius: 30px;
+        box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+        margin-bottom: 60px;
+        border: 3px solid #FFB6C1;
+    }
+
+    .header h1 {
+        font-size: 4em;
+        color: #DC143C;
+        margin-bottom: 20px;
+        text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.1);
+        font-family: 'Playfair display', cursive;
+    }
+
+    .header p {
+        font-size: 1.4em;
+        color: #8B0000;
+        font-style: italic;
+    }
+
+    .section {
+        background: rgba(255, 255, 255, 0.95);
+        padding: 50px;
+        border-radius: 25px;
+        margin-bottom: 50px;
+        box-shadow: 0 15px 40px rgba(0, 0, 0, 0.2);
+        border: 2px solid #FFB6C1;
+    }
+
+    .section h2 {
+        color: #DC143C;
+        font-size: 2.5em;
+        margin-bottom: 30px;
+        text-align: center;
+        text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.1);
+    }
+
+    .surprise-text {
+        background: linear-gradient(135deg, #FFF0F5, #FFE4E1);
+        padding: 30px;
+        border-radius: 15px;
+        margin: 20px 0;
+        border-left: 5px solid #DC143C;
+        font-size: 1.2em;
+        line-height: 2;
+    }
+
+    .surprise-text::before {
+        content: "💝 ";
+        font-size: 1.5em;
+    }
+
+    .love-letter {
+        background: #FFFAF0;
+        padding: 40px;
+        border-radius: 15px;
+        margin: 30px 0;
+        box-shadow: inset 0 0 20px rgba(220, 20, 60, 0.1);
+        border: 2px dashed #FFB6C1;
+        min-height: 300px;
+        font-size: 1.1em;
+        line-height: 2.2;
+        font-style: italic;
+        color: #4a4a4a;
+    }
+
+    .polaroid-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        gap: 40px;
+        margin: 40px 0;
+    }
+
+    .polaroid {
+        background: white;
+        padding: 15px;
+        box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+        transform: rotate(-2deg);
+        transition: transform 0.3s, box-shadow 0.3s;
+    }
+
+    .polaroid:nth-child(even) {
+        transform: rotate(2deg);
+    }
+
+    .polaroid:hover {
+        transform: rotate(0deg) scale(1.05);
+        box-shadow: 0 15px 40px rgba(0, 0, 0, 0.4);
+        z-index: 10;
+    }
+
+    .polaroid-image {
+        width: 100%;
+        height: 300px;
+        background: linear-gradient(135deg, #FFE4E1, #FFC0CB);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 3em;
+        color: #DC143C;
+        margin-bottom: 15px;
+    }
+
+    .polaroid-caption {
+        text-align: center;
+        font-family: 'Courier New', monospace;
+        color: #555;
+        font-size: 1em;
+        min-height: 40px;
+        padding: 10px;
+    }
+
+    .music-section {
+        background: linear-gradient(135deg, #FFE4E1, #FFF0F5);
+        padding: 40px;
+        border-radius: 20px;
+        text-align: center;
+        border: 3px solid #FFB6C1;
+    }
+
+    .music-section h3 {
+        color: #DC143C;
+        font-size: 2em;
+        margin-bottom: 20px;
+    }
+
+    .music-placeholder {
+        background: white;
+        padding: 40px;
+        border-radius: 15px;
+        margin: 20px 0;
+        box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+    }
+
+    .music-placeholder p {
+        color: #666;
+        font-size: 1.1em;
+        margin-bottom: 15px;
+    }
+
+    .music-placeholder input {
+        width: 80%;
+        padding: 15px;
+        border: 2px solid #FFB6C1;
+        border-radius: 10px;
+        font-size: 1em;
+    }
+
+    .hearts {
+        text-align: center;
+        font-size: 3em;
+        margin: 40px 0;
+        animation: pulse 2s infinite;
+    }
+
+    @keyframes pulse {
+        0%, 100% { transform: scale(1); }
+        50% { transform: scale(1.1); }
+    }
+
+    .floating-hearts {
+        position: fixed;
+        bottom: -50px;
+        animation: float-up 10s infinite;
+        font-size: 2em;
+        opacity: 0.6;
+        pointer-events: none;
+        z-index: 999;
+    }
+
+    @keyframes float-up {
+        0% { bottom: -50px; opacity: 0; }
+        50% { opacity: 0.6; }
+        100% { bottom: 100vh; opacity: 0; }
+    }
+
+    .quote {
+        text-align: center;
+        font-size: 1.5em;
+        font-style: italic;
+        color: #8B0000;
+        padding: 30px;
+        background: rgba(255, 255, 255, 0.9);
+        border-radius: 15px;
+        margin: 40px 0;
+        border-top: 3px solid #DC143C;
+        border-bottom: 3px solid #DC143C;
+        animation:fadeInUp 1.5s ease-out;
+
+    }
+
+    .final-message {
+        text-align: center;
+        padding: 60px 40px;
+        background: rgba(255, 255, 255, 0.95);
+        border-radius: 25px;
+        margin-top: 60px;
+        border: 3px solid #FFB6C1;
+    }
+
+    .final-message h2 {
+        font-size: 3em;
+        color: #DC143C;
+        margin-bottom: 20px;
+    }
+
+    .final-message p {
+        font-size: 1.3em;
+        color: #8B0000;
+        line-height: 2;
+    }
+</style>
+```
+
+</head>
+<body>
+    <div class="rose-border top-left"></div>
+    <div class="rose-border top-right"></div>
+    <div class="rose-border bottom-left"></div>
+    <div class="rose-border bottom-right"></div>
+
+```
+<div class="floating-hearts" style="left: 10%; animation-delay: 0s;">❤️</div>
+<div class="floating-hearts" style="left: 30%; animation-delay: 2s;">😘</div>
+<div class="floating-hearts" style="left: 50%; animation-delay: 4s;">💋</div>
+<div class="floating-hearts" style="left: 70%; animation-delay: 6s;">🎀</div>
+<div class="floating-hearts" style="left: 90%; animation-delay: 8s;">❤️</div>
+
+<div class="container">
+    <div class="header">
+        <h1>HAPPY 18TH BIRTHDAY MERI JAAN!!</h1>
+       
+ <p>You are my every happiest moment combined..💕❤️</p>
+    </div>
+
+    <div class="section">
+        <h2>✨ Kuch Dil ki Baatein ✨</h2>
+        
+        <div class="surprise-text">
+            Every moment with you feels like a dream I never want to wake up from. You are my sunshine on cloudy days, my anchor in stormy seas, and my greatest adventure.
+        </div>
+
+        <div class="surprise-text">
+            Do you remember the first time our eyes met? Time stood still, and in that moment, I knew my life would never be the same. You walked into my world and painted it with colors I never knew existed.
+        </div>
+
+        <div class="surprise-text">
+            Your laugh is my favorite melody, your smile is my daily dose of happiness, and your love is the greatest gift I've ever received. Thank you for choosing me, every single day.
+        </div>
+
+        <div class="surprise-text">
+            In a world full of temporary things, you are my forever. Through every season, every challenge, every joy—you are the constant that makes everything worthwhile.
+        </div>
+
+        <div class="surprise-text">
+            You are not just my wife; you are my best friend, my confidante, my partner in crime, and the love of my life. I fall in love with you more deeply with each passing day.
+        </div>
+
+   <div class="surprise-text">
+            You are not just my wife; you are my best friend, my confidante, my partner in crime, and the love of my life. I fall in love with you more deeply with each passing day.
+        </div>
+ 
+    <div class="surprise-text">
+            You are not just my wife; you are my best friend, my confidante, my partner in crime, and the love of my life. I fall in love with you more deeply with each passing day.
+        </div>
+    
+</div>
+
+    <div class="hearts">I LOVE YOU VERYY MUCHH ❤️</div>
+
+    <div class="section">
+        <h2>💌 Personal Love Letters 💌</h2>
+        
+        <div class="love-letter">
+            <p><strong>Letter 1:</strong></p>
+            <p>[Add your first personal letter here - pour your heart out, share a cherished memory, express what she means to you, or write about your dreams together...]</p>
+        </div>
+
+        <div class="love-letter">
+            <p><strong>Letter 2:</strong></p>
+            <p>[Add your second personal letter here - maybe recall a special moment, describe why you fell in love, or share your promises for the future...]</p>
+        </div>
+
+        <div class="love-letter">
+            <p><strong>Letter 3:</strong></p>
+            <p>[Add your third personal letter here - express gratitude, share inside jokes, or write about the little things that make your love unique...]</p>
+        </div>
+    </div>
+
+    <div class="quote">
+        "In all the world, there is no heart for me like yours. In all the world, there is no love for you like mine."
+    </div>
+
+    <div class="section">
+        <h2>📸 Our Memories 📸</h2>
+        <p style="text-align: center; margin-bottom: 30px; font-size: 1.2em; color: #8B0000;">
+            These frames hold the moments that make my heart full
+        </p>
+        
+        <div class="polaroid-grid">
+            <div class="polaroid">
+                <div class="polaroid-image">📷</div>
+                <div class="polaroid-caption">
+                    [Add Photo 1]<br>
+                    Caption: Our first adventure together
+                </div>
+            </div>
+
+            <div class="polaroid">
+                <div class="polaroid-image">📷</div>
+                <div class="polaroid-caption">
+                    [Add Photo 2]<br>
+                    Caption: The day you said "Yes"
+                </div>
+            </div>
+
+            <div class="polaroid">
+                <div class="polaroid-image">📷</div>
+                <div class="polaroid-caption">
+                    [Add Photo 2]<br>
+                    Caption: The day you said "Yes"
+                </div>
+            </div>
+
+            <div class="polaroid">
+                <div class="polaroid-image">📷</div>
+                <div class="polaroid-caption">
+                    [Add Photo 3]<br>
+                    Caption: Dancing in the kitchen
+                </div>
+            </div>
+
+            <div class="polaroid">
+                <div class="polaroid-image">📷</div>
+                <div class="polaroid-caption">
+                    [Add Photo 2]<br>
+                    Caption: The day you said "Yes"
+                </div>
+            </div>
+          
+  <div class="polaroid">
+                <div class="polaroid-image">📷</div>
+                <div class="polaroid-caption">
+                    [Add Photo 4]<br>
+                    Caption: Sunset moments with you
+                </div>
+            </div>
+
+            <div class="polaroid">
+                <div class="polaroid-image">📷</div>
+                <div class="polaroid-caption">
+                    [Add Photo 5]<br>
+                    Caption: Your beautiful smile
+                </div>
+            </div>
+
+            <div class="polaroid">
+                <div class="polaroid-image">📷</div>
+                <div class="polaroid-caption">
+                    [Add Photo 6]<br>
+                    Caption: Forever my favorite view
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="hearts">💕 💖 💝 💗 💓</div>
+
+    <div class="section">
+        <h2>🎵 Our Song 🎵</h2>
+        <div class="music-section">
+            <h3>The Melody of Our Love</h3>
+            <div class="music-placeholder">
+                <p>🎼 Add the song that reminds you of us 🎼</p>
+                <p style="font-size: 0.9em; color: #888; margin-top: 20px;">
+                    You can embed a music link here from YouTube, Spotify, or any music platform.<br>
+                    Simply replace this placeholder with an embedded audio player or music video link.
+                </p>
+                <input type="text" placeholder="Paste your music link or embed code here..." style="margin-top: 20px;">
+            </div>
+            <p style="margin-top: 30px; font-size: 1.2em; color: #DC143C; font-style: italic;">
+                Every time I hear this song, I think of you and smile ❤️
+            </p>
+        </div>
+    </div>
+
+    <div class="quote">
+        "You are my today and all of my tomorrows."
+    </div>
+
+    <div class="section">
+        <h2>💝 More Love Letters 💝</h2>
+        
+        <div class="love-letter">
+            <p><strong>Letter 4:</strong></p>
+            <p>[Add another heartfelt message here - perhaps about how she inspires you, the way she makes ordinary days extraordinary, or your favorite things about her...]</p>
+        </div>
+
+        <div class="love-letter">
+            <p><strong>Letter 5:</strong></p>
+            <p>[Share more of your heart - write about your journey together, the challenges you've overcome side by side, or the future you're building together...]</p>
+        </div>
+    </div>
+
+    <div class="hearts">❤️ 💕 💖 💝 💗 💓 💞</div>
+
+    <div class="final-message">
+        <h2>Forever Yours</h2>
+        <p>Thank you for being you.</p>
+        <p>Thank you for loving me.</p>
+        <p>Thank you for making every day an adventure.</p>
+        <p style="margin-top: 30px; font-size: 1.5em; color: #DC143C;">
+            I love you more than words could ever express ❤️
+        </p>
+        <div style="margin-top: 40px; font-size: 2.5em;">
+            💕 Forever & Always 💕
+        </div>
+    </div>
+</div>
+```
+
+</body>
+</html>
